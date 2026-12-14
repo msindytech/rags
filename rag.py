@@ -35,6 +35,7 @@ def retrieve(question, k=3):
 while True:
     question = input("Ask: ")
     context = "\n\n".join(retrieve(question))
+    print(context)
     prompt = f"""Answer the question using the context below. 
 If the answer is not contained, say "I don't know."
 
