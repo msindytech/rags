@@ -2,10 +2,7 @@
 
 Byte Bistro is a small coffee shop and co-working cafe located in Austin, Texas. It was founded in 2021 by Maria Octa.
 
-Open Hours of Operation
-- Monday--Friday: 7:00 a.m. -- 9:00 p.m.
-- Saturday--Sunday: 8:00 a.m. -- 6:00 p.m.
-- Closed holidays: Thanksgiving Day and Christmas Day.
+Opening Hours of Operation are on Monday to Friday from 7:00 a.m. to 9:00 p.m. Saturday and Sunday are from 8:00 a.m. to 6:00 p.m. The cafe is Closed on Thanksgiving and Christmas Day.
 
 Employee Benefits and Discounts
 - Every employee receives one free drink per shift.
