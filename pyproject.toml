@@ -1,7 +1,7 @@
 [project]
 name = "rags"
 version = "0.1.0"
-description = "Add your description here"
+description = "A local RAG chatbot built from scratch with Ollama and NumPy that answers questions from your own documents."
 readme = "README.md"
 authors = [
     { name = "krypticlady", email = "thekrypticlady@gmail.com" }

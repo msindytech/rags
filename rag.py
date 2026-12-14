@@ -21,7 +21,8 @@ def ask_llm(prompt):
     return r.json()["message"]["content"]
 
 chunks = []
-for file in Path("docs").glob("*.md"):
+DOCS_DIR = Path(__file__).parent / "src" / "rags"  # folder with the .md files to search
+for file in DOCS_DIR.glob("*.md"):
     chunks += [p.strip() for p in file.read_text(encoding="utf-8").split("\n\n") if p.strip()]
 
 chunk_vectors = embed(chunks)
