@@ -81,4 +81,4 @@ To use your own documents, add `.md` files to `src/rags/`.
 
 ## About me
 
-Systems engineer with 10+ years in engineering, now building applied AI tools in Python. [LinkedIn](https://www.linkedin.com/in/your-handle)
+Systems engineer with 10+ years in engineering, now building applied AI tools in Python. [LinkedIn](https://www.linkedin.com/in/indiahuguely)
